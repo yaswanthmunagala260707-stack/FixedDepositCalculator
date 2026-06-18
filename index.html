@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FD Calculator</title>
+        <style>
+             body { font-family: Arial; margin: 60px auto; max-width: 480px;background-color:rgb(184, 204, 243); }
+             h1 { text-align: center; margin-bottom: 30px; color:rgb(65, 30, 191)}
+             label { display: block; margin-bottom: 16px; font-size:20px; color:rgb(154, 96, 234); font-weight: bold; }
+             input[type="range"] { width: 100%; margin-top: 1px;  }
+             button { display: block; width: 100%; padding: 10px; font-size: 1rem; margin-top: 20px; cursor: pointer; }
+             .calculator {background-color: white;border: 2px solid rgb(65, 30, 191);border-radius: 10px;padding: 20px; margin-top: 30px;}
+
+        </style>
+    </head>
+    <body>
+        <div class="calculator">
+            <h1>FD Claculator</h1>
+            <div class="input-section">
+                <label for="investment">Total</label>
+                <input type="range" id="investment" min="1000" max="1000000" step="1000" value="100000">
+                <span id="investment-value" >100000</span>
+            </div>
+            <div class="input-section">
+                <label for="interest-rate">Rate Of Interest</label>
+                <input type="range" id="interest-rate" min="1" max="18" step="0.1" value="6.5">
+                <span id="interest-rate-value" >6.5%</span>
+            </div>
+            <div class="input-section">
+                <label for="time-period">Time Period</label>
+                <input type="range" id="time-period" min="1" max="60" step="1" value="6">
+                <span id="time-period-value" >6</span>
+            </div>
+            <button onclick="calculate()">Invest Now</button>
+            <div class="output-section">
+                <p>Invested amount: <span id="invested-amount">---</span></p>
+                <p>Estimated Returns: <span id="estimated-returns">---</span></p>
+                <p>Total amount: <span id="total-value">---</span></p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
